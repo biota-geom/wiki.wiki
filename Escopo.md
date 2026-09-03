@@ -1,3 +1,7 @@
+| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](Mockups) | [Configuração](configuração) | [Arquitetura](arquitetura) | [Banco de dados](bd) | [Frontend](frontend) | [Backend](backend) | [Gerência](gerência) |
+| :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :---------------: | :---------------: | :--------------------: | :--------------------: |
+
+
 Este documento apresenta a documentação técnica e conceitual do sistema Biota-Geom, desenvolvida com o objetivo de estruturar e detalhar as etapas envolvidas no planejamento, desenvolvimento e implementação da solução proposta.
 Nas seções acima, é possível navegar entre os diferentes componentes do projeto, incluindo o escopo, o processo de desenvolvimento, os mockups de design, a configuração do ambiente, bem como a arquitetura do sistema, banco de dados, qualidade, frontend e backend.
 Cada aba contém informações detalhadas que auxiliam na compreensão do funcionamento, das tecnologias empregadas e das decisões técnicas adotadas durante o desenvolvimento.
