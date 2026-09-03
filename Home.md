@@ -1,4 +1,4 @@
-| [Home](home) | [**Escopo**](escopo) | [Processo](processo) | [Design/Mockups](Mockups) | [Configuração](configuração) | [Arquitetura](arquitetura) | [BD](Banco de Dados) | [Frontend](frontend) | [Backend](backend) | [Gerência](gerência) |
+| [**Home**](home) | [Escopo](escopo) | [Processo](processo) | [Design/Mockups](Mockups) | [Configuração](configuração) | [Arquitetura](arquitetura) | [Banco de dados](bd) | [Frontend](frontend) | [Backend](backend) | [Gerência](gerência) |
 | :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :---------------: | :---------------: | :--------------------: | :--------------------: |
 
 ### Bem vindo à Wiki do projeto Biota-Geom
