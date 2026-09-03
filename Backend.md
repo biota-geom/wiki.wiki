@@ -37,6 +37,5 @@ As principais tecnologias e bibliotecas utilizadas são:
 ```bash
 .
 ├── src
-├── app/               # Páginas e rotas da aplicação (Next.js App Router)
 └── README.md          # Documentação do projeto
 ```
