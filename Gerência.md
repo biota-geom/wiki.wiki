@@ -1,3 +1,5 @@
+| [Home](home) | [Escopo](escopo) | [Processo](processo) | [Design/Mockups](Mockups) | [Configuração](configuração) | [Arquitetura](arquitetura) | [Banco de dados](bd) | [Frontend](frontend) | [**Backend**](backend) | [Gerência](gerência) |
+| :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :---------------: | :---------------: | :--------------------: | :--------------------: |
 
 
 ## Sumário
@@ -9,23 +11,23 @@
 
 ## Cronograma
 
-### 📃 Sprint 0 | 04/08 a 25/08
-- 04/08 - Apresentação do projeto pelos stakeholders  
-- 06/08 a 18/08 - Planejamento de *user stories* e *mockups*  
-- 20/08 - Apresentação das *user stories* e *mockups* para os stakeholders e *planning* da Sprint 1  
-- 25/08 - Retrospectiva da Sprint 0  
+### 📃 Sprint 0 | 04/08 a 01/09
+- 11/08 - Apresentação do projeto pelos stakeholders  
+- 13/08 a 25/08 - Planejamento de *user stories* e *mockups*  
+- 27/08 - Apresentação das *user stories* e *mockups* para os stakeholders e *planning* da Sprint 1  
+- 01/09 - Retrospectiva da Sprint 0  
 
 
-### 📃 Sprint 1 | 27/08 a 15/09
-- 27/08 - Início da Sprint 1  
-- 27/08 a 08/09 - Desenvolvimento da *Sprint 1* 
-- 10/09 - Apresentação da Sprint 1 para *stakeholders* e *planning* da Sprint 2
-- 15/09 - Retrospectiva da Sprint 1
+### 📃 Sprint 1 | 03/09 a 17/09
+- 03/09 - Início da Sprint 1  
+- 03/09 a 08/09 - Desenvolvimento da *Sprint 1* 
+- 15/09 - Apresentação da Sprint 1 para *stakeholders* e *planning* da Sprint 2
+- 17/09 - Retrospectiva da Sprint 1
 
 
-### 📃 Sprint 2 | 17/09 a 06/10
-- 17/09 - Início da Sprint 2  
-- 17/09 a 29/09 - Desenvolvimento da *Sprint 2* 
+### 📃 Sprint 2 | 22/09 a 06/10
+- 22/09 - Início da Sprint 2  
+- 22/09 a 29/09 - Desenvolvimento da *Sprint 2* 
 - 01/10 - Apresentação da Sprint 2 para *stakeholders* e *planning* da Sprint 3
 - 06/10 - Retrospectiva da Sprint 2
 
@@ -33,7 +35,7 @@
 ### 📃 Sprint 3 | 08/10 a 03/11
 - 08/10 - Início da Sprint 3  
 - 08/10 a 22/10 - Desenvolvimento da *Sprint 3*
-- 27/10 - Apresentação da Sprint 3 para *stakeholders* e *planning* da Sprint 4
+- 29/10 - Apresentação da Sprint 3 para *stakeholders* e *planning* da Sprint 4
 - 03/11 - Retrospectiva da Sprint 3
 
 
@@ -48,7 +50,7 @@
 
 ### Download
 
-[Baixar cronograma completo em PDF](uploads/847ee008bf34987f0515f65355fb46dd/AGES-2025-2-Cronograma.pdf)
+[Cronograma completo em PDF](https://sarc.pucrs.br/Default/Export.aspx?id=0da2d22c-d631-4d43-b9f4-e5a4641e5755&ano=2026&sem=2)
 
 ## Plano de Comunicação
 
