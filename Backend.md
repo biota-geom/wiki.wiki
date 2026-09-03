@@ -15,19 +15,21 @@ Esta página define os **padrões de desenvolvimento** que devem ser utilizados 
 
 ## Linguagem 
 
-O frontend é desenvolvido em **[React](https://react.dev/)** com **[TypeScript](https://www.typescriptlang.org/)**.
+O backend é desenvolvido em **[NestJS](https://nestjs.com)** sobre o ambiente **[Node.js](https://nodejs.org/en)** com **[TypeScript](https://www.typescriptlang.org/)**.
 
-Estilo e layout são feitos com **[Tailwind CSS](https://tailwindcss.com/)**.
+A arquitetura e a organização de pastas são estruturadas de forma modular através do framework **[NestJS](https://nestjs.com)**.
 
 ---
 
 ## Bibliotecas  
 
-As principais bibliotecas utilizadas são:  
+As principais tecnologias e bibliotecas utilizadas são:
 
-- **React** → criação de interfaces reativas.  
-- **TypeScript** → tipagem estática e segurança no desenvolvimento.  
-- **Tailwind CSS** → estilização rápida e responsiva.  
+**NestJS** → framework estruturado para criação de APIs escaláveis e robustas.
+
+**Node.js** → ambiente de execução para rodar o código JavaScript/TypeScript no servidor.
+
+**TypeScript** → tipagem estática e segurança no desenvolvimento.  
 
 ---
 
