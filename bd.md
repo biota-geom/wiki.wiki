@@ -3,6 +3,7 @@
 
 
 Banco de Dados (PostgreSQL)
+
 PostgreSQL é um sistema de gerenciamento de banco de dados relacional (SGBD) open-source. Ele oferece suporte avançado a transações, integridade referencial, extensibilidade (com tipos personalizados, funções e linguagens), além de excelente desempenho para aplicações de pequeno a grande porte. Ideal para projetos que exigem consistência de dados e operações complexas.
 
 A modelagem do Banco de Dados foi feita com o mesmo, conhecido por:
