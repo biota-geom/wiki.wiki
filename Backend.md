@@ -10,7 +10,6 @@ Esta página define os **padrões de desenvolvimento** que devem ser utilizados 
 1. [Linguagem](#-linguagem)  
 2. [Bibliotecas](#-bibliotecas)  
 3. [Estrutura de Pastas](#-estrutura-de-pastas)  
-4. [Componentes](#-componentes)  
 
 ---
 
