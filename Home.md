@@ -13,15 +13,28 @@
 * Rafael Chanin
 
 **AGES I**
-* AA
+* Bruno Souza As Brito
+* Felipe de Bittencourt Buss
+* Guilherme Mennet Bueno
+* João Pinheiro de Paula
+* Matheus Cademartori Stempniak
 
 **AGES II**
-* AA
+* Adrian Fachi 
+* Davi Barcellos de Lucca
+* Guilherme Borges Cavali
+* Guilherme Carvalho Marafiga
+* Lucas Arieta Pereira da Silva
 
 **AGES III**
-* AA
+* Augusto Ely Missiaggia
+* Isabella Zarosa Cunha
+* Jullia Santos Ross
 
 **AGES IV**
+* Ana Carolina Bregolin Bertuzzo
 * Lucca Zen Mazzoccato
+* Tomáz Maciel Feijo
+* Vicenzo Mattos Frusciante
 
 <img width="1200" height="1600" alt="PHOTO-2026-08-11-18-50-31" src="https://github.com/user-attachments/assets/db9b7454-f0cd-4086-b87c-0404f5692435" />
