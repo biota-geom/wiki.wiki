@@ -1,8 +1,6 @@
 | [Home](home) | [Escopo](escopo) | [Processo](processo) | [Design/Mockups](Mockups) | [Configuração](configuração) | [Arquitetura](arquitetura) | [Banco de dados](bd) | [**Frontend**](frontend) | [Backend](backend) | [Gerência](gerência) |
 | :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :---------------: | :---------------: | :--------------------: | :--------------------: |
 
-# frontend-biota-geom
-
 Base do frontend da plataforma **BiotaGeom**, construída com React, TypeScript,
 Vite e Tailwind CSS.
 
