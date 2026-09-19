@@ -18,7 +18,6 @@ Diagrama de Arquitetura
   <img src="https://github.com/user-attachments/assets/3705a6a5-f1ea-4635-861c-6a5d7a29ff94" width="900" /><br/>
   <em>Visão geral da arquitetura — frontend, backend e banco de dados</em>
 </p>
----
 
 
 Diagrama de Sequência — Login e Requisição Autenticada
