@@ -40,7 +40,7 @@ API em **Node.js + TypeScript**, construída com **NestJS**, seguindo os princí
 - **Qualidade:** testes unitários e e2e com **Jest**, testes de mutação com **Stryker**, lint com ESLint/Prettier e hooks de commit via Husky.
 - **Deploy:** containerizado com **Docker** (`Dockerfile` + `docker-compose.yml`), pipeline de qualidade e build de imagem via GitHub Actions.
 
-## Frontend-SPA única, organizada por features — `frontend-biota-geom`
+## Frontend - `SPA única, organizada por features` 
 
 **SPA em React 19 + TypeScript**, criada com **Vite**, seguindo uma organização por *features* (`src/features/<nome>`) além de `pages`, `components` e `services`.
 
