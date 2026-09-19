@@ -13,4 +13,8 @@ O biota-geom é dividido em dois serviços independentes — frontend-biota-geom
 
 Diagrama de Arquitetura
 ---
-<p align="center"> <img src="./diagrama-arquitetura.svg" width="900" /><br/> <em>Visão geral da arquitetura — frontend, backend e banco de dados</em> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3705a6a5-f1ea-4635-861c-6a5d7a29ff94" width="900" /><br/>
+  <em>Visão geral da arquitetura — frontend, backend e banco de dados</em>
+</p>
+
