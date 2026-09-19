@@ -5,3 +5,12 @@ Diagrama de deploy
 
 <img width="1279" height="892" alt="image" src="https://github.com/user-attachments/assets/6dd32df6-9b05-490f-9281-bbb849e71df5" />
 
+
+Visão Macro
+---
+
+O biota-geom é dividido em dois serviços independentes — frontend-biota-geom e backend-biota-geom — que se comunicam via REST utilizando Bearer token (JWT). O backend segue os princípios de Clean Architecture, separando presentation, application, domain e infra, e persiste os dados em PostgreSQL + PostGIS.
+
+Diagrama de Arquitetura
+---
+<p align="center"> <img src="./diagrama-arquitetura.svg" width="900" /><br/> <em>Visão geral da arquitetura — frontend, backend e banco de dados</em> </p>
