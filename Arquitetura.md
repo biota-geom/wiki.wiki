@@ -34,7 +34,6 @@ Diagrama de deploy
 
 API em **Node.js + TypeScript**, construída com **NestJS**, seguindo os princípios de **Clean Architecture**. Cada feature vive em `src/modules/<nome>`, dividida em 4 camadas: `domain` (regras de negócio, sem dependência de framework), `application` (casos de uso), `infra` (implementação com Prisma) e `presentation` (controllers e DTOs HTTP).
 
-- **Módulos atuais:** `auth` (login, registro, refresh token), `users`, `customers` (empresas atendidas pela consultoria), `esg-metrics` (indicadores ESG) e `sectors`.
 - **Autenticação:** JWT (`@nestjs/jwt`) com hash de senha via **Argon2** (`@node-rs/argon2`), protegida por `JwtAuthGuard` e rate limiting (`@nestjs/throttler`).
 - **Persistência:** **PostgreSQL/PostGIS** via **Prisma ORM** (v7, com `@prisma/adapter-pg`), com migrations versionadas em `prisma/migrations`.
 - **Validação:** schemas com **Zod**, documentação automática via **Swagger** (`/docs`).
