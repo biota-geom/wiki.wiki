@@ -19,6 +19,8 @@ Diagrama de Arquitetura
   <em>Visão geral da arquitetura — frontend, backend e banco de dados</em>
 </p>
 ---
+
+
 Diagrama de Sequência — Login e Requisição Autenticada
 ---
 <p align="center">
