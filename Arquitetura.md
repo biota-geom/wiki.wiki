@@ -22,7 +22,7 @@ Diagrama de Arquitetura
 Diagrama de Sequência — Login e Requisição Autenticada
 ---
 <p align="center">
-  <img src="URL_DO_DIAGRAMA_DE_SEQUENCIA_AQUI" width="900" /><br/>
+  <img src="https://github.com/user-attachments/assets/011b9fee-f9a0-4066-ad17-079f8a246df1" width="900" /><br/>
   <em>Fluxo de login, refresh de token e requisição autenticada</em>
 </p>
 
