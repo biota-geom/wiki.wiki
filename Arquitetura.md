@@ -2,14 +2,6 @@
 | :----------: | :-------------------------------: | :------------------: | :--------------: | :--------------------------: | :--------------------: | :---------------: | :---------------: | :--------------------: | :--------------------: |
 
 
-Diagrama de deploy
----
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6dd32df6-9b05-490f-9281-bbb849e71df5" width="900" /><br/>
-  <em>Diagrama de deploy</em>
-</p>
-
 Visão Macro
 ---
 
@@ -30,3 +22,10 @@ Diagrama de Sequência — Login e Requisição Autenticada
   <em>Fluxo de login, refresh de token e requisição autenticada</em>
 </p>
 
+Diagrama de deploy
+---
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6dd32df6-9b05-490f-9281-bbb849e71df5" width="900" /><br/>
+  <em>Diagrama de deploy</em>
+</p>
