@@ -30,7 +30,7 @@ Diagrama de deploy
   <em>Diagrama de deploy</em>
 </p>
 
-## Backend-monolito modular— `backend-biota-geom`
+## Backend— `monolito modular`
 
 API em **Node.js + TypeScript**, construída com **NestJS**, seguindo os princípios de **Clean Architecture**. Cada feature vive em `src/modules/<nome>`, dividida em 4 camadas: `domain` (regras de negócio, sem dependência de framework), `application` (casos de uso), `infra` (implementação com Prisma) e `presentation` (controllers e DTOs HTTP).
 
