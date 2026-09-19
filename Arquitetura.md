@@ -30,7 +30,7 @@ Diagrama de deploy
   <em>Diagrama de deploy</em>
 </p>
 
-## Backend — `backend-biota-geom`
+## Backend-monolito modular— `backend-biota-geom`
 
 API em **Node.js + TypeScript**, construída com **NestJS**, seguindo os princípios de **Clean Architecture**. Cada feature vive em `src/modules/<nome>`, dividida em 4 camadas: `domain` (regras de negócio, sem dependência de framework), `application` (casos de uso), `infra` (implementação com Prisma) e `presentation` (controllers e DTOs HTTP).
 
@@ -40,7 +40,7 @@ API em **Node.js + TypeScript**, construída com **NestJS**, seguindo os princí
 - **Qualidade:** testes unitários e e2e com **Jest**, testes de mutação com **Stryker**, lint com ESLint/Prettier e hooks de commit via Husky.
 - **Deploy:** containerizado com **Docker** (`Dockerfile` + `docker-compose.yml`), pipeline de qualidade e build de imagem via GitHub Actions.
 
-## Frontend — `frontend-biota-geom`
+## Frontend-SPA única, organizada por features — `frontend-biota-geom`
 
 **SPA em React 19 + TypeScript**, criada com **Vite**, seguindo uma organização por *features* (`src/features/<nome>`) além de `pages`, `components` e `services`.
 
