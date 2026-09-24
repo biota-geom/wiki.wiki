@@ -15,7 +15,6 @@
 **AGES I**
 * Bruno Souza As Brito
 * Felipe de Bittencourt Buss
-* Guilherme Mennet Bueno
 * João Pinheiro de Paula
 * Matheus Cademartori Stempniak
 
