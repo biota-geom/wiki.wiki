@@ -82,4 +82,4 @@
 | **AGES III (Arquiteto de Software)** | Avaliar riscos técnicos relacionados à arquitetura do sistema, propor soluções estruturais para aumentar a estabilidade e segurança da aplicação e apoiar decisões de design técnico. |
 | **AGES II (Responsável pelo Banco de Dados)** | Monitorar e mitigar riscos que afetem a integridade, desempenho e disponibilidade dos dados. |
 | **AGES I (Desenvolvedores)** | Identificar e comunicar riscos encontrados durante o desenvolvimento, aplicar boas práticas de codificação e colaborar na execução das ações de contingência. |
-| **Stakeholder (Cliente Hopeful)** | Acompanhar o andamento das sprints, validar entregas, comunicar mudanças de prioridade e apoiar a equipe na mitigação de riscos que envolvam decisões externas. |
+| **Stakeholder (Cliente)** | Acompanhar o andamento das sprints, validar entregas, comunicar mudanças de prioridade e apoiar a equipe na mitigação de riscos que envolvam decisões externas. |
