@@ -3,6 +3,20 @@
 
 # Mockups
 
+## Design
+
+Esta página reúne as principais telas do protótipo do BiotaGeom, desenvolvido no Figma. O design foi pensado para dar apoio à gestão ambiental das empresas, concentrando em um só lugar o controle de licenças, condicionantes, legislação, indicadores ESG e documentos.
+
+### Princípios
+
+- **Clareza:** interface limpa, com listagens e tabelas organizadas, para que o usuário encontre rapidamente o que precisa.
+- **Consistência:** os elementos se repetem entre as telas (menu de navegação, botões, formulários e modais de cadastro e edição), o que facilita o aprendizado do sistema.
+- **Foco no acompanhamento:** o Dashboard e as telas de licenças e condicionantes destacam status e prazos, ajudando o usuário a agir antes dos vencimentos.
+
+### Telas apresentadas
+
+As telas abaixo seguem o fluxo principal do sistema: Login, Administração de Empresas, Dashboard, Licenças Ambientais, Condicionantes Ambientais, Legislação Ambiental, Indicadores ESG e Repositório de Documentos. As telas secundárias (modais de cadastro e edição, detalhes e renovação de licenças) estão no arquivo completo do Figma.
+
 ## 1. Login
 
 ![Login](https://github.com/user-attachments/assets/e5ebccbd-cd52-428e-ab69-41fa7dc49024)
@@ -34,3 +48,7 @@
 ## 8. Repositório de Documentos
 
 ![Repositório de Documentos](https://github.com/user-attachments/assets/8942bc19-1864-4601-a59a-6d36b78fd946)
+
+## Protótipo completo no Figma
+
+[Abrir o arquivo BiotaGeom no Figma](https://www.figma.com/design/QggjxN7ebEYkewYcgAiO7R/BiotaGeom.)
