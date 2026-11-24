@@ -36,4 +36,4 @@
 * Tomáz Maciel Feijo
 * Vicenzo Mattos Frusciante
 
-<img width="1200" height="1600" alt="PHOTO-2026-08-11-18-50-31" src="https://github.com/user-attachments/assets/db9b7454-f0cd-4086-b87c-0404f5692435" />
+<img alt="PHOTO-2026-08-11-18-50-31" src="https://github.com/user-attachments/assets/db9b7454-f0cd-4086-b87c-0404f5692435" width="500" />
